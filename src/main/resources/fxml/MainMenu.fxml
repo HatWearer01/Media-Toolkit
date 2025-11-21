@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+
+<StackPane xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mediatoolkit.ui.controllers.MainMenuController" styleClass="screen-root">
+   <children>
+      <VBox alignment="CENTER" spacing="24" styleClass="hero-card">
+         <HBox alignment="CENTER" spacing="12">
+            <ImageView fx:id="appIcon" fitWidth="48" fitHeight="48" preserveRatio="true" pickOnBounds="true"/>
+            <Label text="MEDIA TOOLKIT" styleClass="app-title"/>
+         </HBox>
+         <Label text="Command the chaos." wrapText="true" styleClass="hero-title"/>
+         <Label text="A modern console for media power-users. Search with intent, profile sprawling folders and ship clean reports without wrestling with scripts." wrapText="true" styleClass="hero-subtitle"/>
+         <HBox alignment="CENTER" spacing="14">
+            <Button fx:id="searchButton" text="Search Files" onAction="#handleSearchFiles" styleClass="primary-button"/>
+            <Button fx:id="analyzeButton" text="Analyze Folders" onAction="#handleAnalyzeFolders" styleClass="primary-button"/>
+         </HBox>
+         <Button fx:id="settingsButton" text="Settings" onAction="#handleSettings" styleClass="ghost-button"/>
+         <HBox alignment="CENTER" spacing="12" styleClass="metrics-row">
+            <VBox alignment="CENTER_LEFT" spacing="2" styleClass="metric-card">
+               <Label text="Multi-Drive Parity" styleClass="metric-eyebrow"/>
+               <Label text="Cross-drive mapping keeps mirrored libraries honest." wrapText="true" styleClass="metric-body"/>
+            </VBox>
+            <VBox alignment="CENTER_LEFT" spacing="2" styleClass="metric-card">
+               <Label text="Zero Setup" styleClass="metric-eyebrow"/>
+               <Label text="Portable builds bundle the runtime for every teammate." wrapText="true" styleClass="metric-body"/>
+            </VBox>
+         </HBox>
+      </VBox>
+   </children>
+</StackPane>
+

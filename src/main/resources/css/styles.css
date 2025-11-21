@@ -1,0 +1,705 @@
+/* ============================================================================
+   Neo-Professional Design System
+   Inspired by Fluent/SF aesthetic with glass surfaces + gradients
+   ============================================================================ */
+
+.root {
+    -fx-font-family: "Inter", "Segoe UI", "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: linear-gradient(to bottom right, #0a0d18, #141b2e 60%, #1a2338);
+    -fx-text-fill: #f4f6fb;
+    -fx-accent: #6c63ff;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+.screen-root {
+    -fx-padding: 32px;
+}
+
+
+.hero-card {
+    -fx-background-color: rgba(15, 20, 35, 0.9);
+    -fx-background-radius: 32px;
+    -fx-padding: 48px 56px;
+    -fx-effect: dropshadow(gaussian, rgba(8, 12, 24, 0.6), 40, 0.35, 0, 18);
+    -fx-max-width: 640px;
+}
+
+.eyebrow-label {
+    -fx-text-fill: rgba(255, 255, 255, 0.55);
+    -fx-font-size: 13px;
+    -fx-letter-spacing: 3px;
+    -fx-font-weight: 600;
+}
+
+.app-title {
+    -fx-text-fill: #f4f6fb;
+    -fx-font-size: 28px;
+    -fx-letter-spacing: 6px;
+    -fx-font-weight: 800;
+    -fx-effect: dropshadow(gaussian, rgba(108, 99, 255, 0.4), 12, 0, 0, 4);
+}
+
+.hero-title {
+    -fx-font-size: 36px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #f3f5ff;
+    -fx-letter-spacing: -0.5px;
+}
+
+.hero-subtitle {
+    -fx-text-fill: rgba(243, 245, 255, 0.8);
+    -fx-font-size: 14px;
+    -fx-line-spacing: 6px;
+}
+
+.metrics-row {
+    -fx-alignment: center;
+    -fx-padding: 12px 0 0 0;
+}
+
+.metric-card {
+    -fx-background-color: rgba(255, 255, 255, 0.08);
+    -fx-padding: 16px 18px;
+    -fx-background-radius: 14px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.25), 20, 0.25, 0, 8);
+    -fx-min-width: 220px;
+}
+
+.metric-eyebrow {
+    -fx-text-fill: #9ab3ff;
+    -fx-font-weight: 600;
+    -fx-font-size: 12px;
+    -fx-letter-spacing: 1px;
+    -fx-text-transform: uppercase;
+}
+
+.metric-body {
+    -fx-text-fill: rgba(255, 255, 255, 0.75);
+    -fx-font-size: 12px;
+}
+
+.section-toolbar {
+    -fx-background-color: rgba(15, 20, 35, 0.85);
+    -fx-padding: 20px 26px;
+    -fx-background-radius: 22px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.35), 30, 0.35, 0, 12);
+}
+
+.section-eyebrow {
+    -fx-text-fill: #6c63ff;
+    -fx-font-weight: 600;
+    -fx-letter-spacing: 2px;
+}
+
+.section-title {
+    -fx-text-fill: #f4f6fb;
+    -fx-font-size: 24px;
+    -fx-font-weight: 700;
+}
+
+.section-subtitle {
+    -fx-text-fill: rgba(238, 240, 247, 0.8);
+    -fx-font-size: 13px;
+}
+
+.section-description {
+    -fx-text-fill: rgba(255, 255, 255, 0.6);
+    -fx-font-size: 12px;
+}
+
+.section-footer {
+    -fx-background-color: rgba(15, 20, 35, 0.8);
+    -fx-padding: 18px 26px;
+    -fx-background-radius: 18px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.45), 24, 0.34, 0, 10);
+}
+
+.options-menu {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+    -fx-border-color: rgba(255, 255, 255, 0.2);
+    -fx-border-radius: 14px;
+    -fx-background-radius: 14px;
+    -fx-padding: 6px 16px;
+    -fx-text-fill: #f4f6fb;
+    -fx-font-weight: 600;
+}
+
+.options-menu .label {
+    -fx-text-fill: #f4f6fb;
+    -fx-font-size: 13px;
+}
+
+.options-menu .arrow-button,
+.options-menu .arrow {
+    -fx-background-color: transparent;
+}
+
+.context-menu {
+    -fx-background-color: rgba(15, 20, 35, 0.95);
+    -fx-background-radius: 12px;
+    -fx-border-radius: 12px;
+    -fx-border-color: rgba(255, 255, 255, 0.12);
+}
+
+.context-menu .menu-item {
+    -fx-text-fill: #f4f6fb;
+    -fx-padding: 8px 16px;
+}
+
+.context-menu .menu-item:focused {
+    -fx-background-color: rgba(108, 99, 255, 0.35);
+}
+
+.data-card {
+    -fx-background-color: rgba(15, 20, 35, 0.85);
+    -fx-background-radius: 22px;
+    -fx-padding: 16px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.45), 40, 0.35, 0, 16);
+}
+
+.search-input, .text-field, .depth-input {
+    -fx-background-color: rgba(255, 255, 255, 0.08);
+    -fx-border-color: rgba(255, 255, 255, 0.12);
+    -fx-border-radius: 12px;
+    -fx-background-radius: 12px;
+    -fx-padding: 10px 16px;
+    -fx-text-fill: #f6f7ff;
+    -fx-prompt-text-fill: rgba(246, 247, 255, 0.5);
+}
+
+.search-input:focused, .text-field:focused, .depth-input:focused {
+    -fx-border-color: #6c63ff;
+    -fx-effect: dropshadow(gaussian, rgba(108, 99, 255, 0.5), 20, 0.35, 0, 4);
+}
+
+.status-pill, .page-number-pill {
+    -fx-background-color: rgba(108, 99, 255, 0.18);
+    -fx-text-fill: #d6d3ff;
+    -fx-padding: 6px 14px;
+    -fx-font-weight: 600;
+    -fx-background-radius: 999px;
+}
+
+.status-pill.success {
+    -fx-background-color: rgba(75, 222, 151, 0.25);
+    -fx-text-fill: #b1ffd9;
+}
+
+.status-pill.error {
+    -fx-background-color: rgba(255, 99, 123, 0.25);
+    -fx-text-fill: #ffc8d2;
+}
+
+.status-pill.warning {
+    -fx-background-color: rgba(255, 193, 59, 0.25);
+    -fx-text-fill: #ffe2b3;
+}
+
+.page-meta {
+    -fx-text-fill: rgba(255, 255, 255, 0.55);
+    -fx-font-size: 12px;
+    -fx-letter-spacing: 1px;
+}
+
+/* ============================================================================
+  Premium Button Styling - Override JavaFX defaults completely
+  ============================================================================ */
+.primary-button, .secondary-button, .ghost-button {
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+    -fx-padding: 10px 24px;
+    -fx-background-radius: 14px;
+    -fx-border-radius: 14px;
+    -fx-cursor: hand;
+    -fx-background-insets: 0, 0, 0, 0;
+    -fx-border-insets: 0;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 10, 0, 0, 2);
+    -fx-border-width: 0;
+    -fx-text-fill: #f4f6fb;
+    -fx-min-height: 42px;
+    -fx-pref-height: 42px;
+}
+
+
+.xl-button {
+    -fx-font-size: 15px;
+    -fx-font-weight: 600;
+    -fx-padding: 14px 32px;
+    -fx-min-width: 180px;
+    -fx-pref-width: 180px;
+    -fx-background-radius: 14px;
+    -fx-border-radius: 14px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.25), 10, 0, 0, 3);
+}
+
+/* Primary Button - Gradient with dark text */
+.primary-button {
+    -fx-background-color: linear-gradient(to right, #6c63ff, #5de0e6);
+    -fx-text-fill: #05060a;
+    -fx-border-width: 0;
+    -fx-background-insets: 0, 0, 0, 0;
+}
+
+.primary-button .text {
+    -fx-fill: #05060a;
+    -fx-font-weight: 600;
+}
+
+.primary-button:hover {
+    -fx-background-color: linear-gradient(to right, #8b83ff, #7cf0f4);
+    -fx-text-fill: #05060a;
+    -fx-effect: dropshadow(gaussian, rgba(108, 99, 255, 0.4), 12, 0, 0, 4);
+}
+
+
+.primary-button:hover .text {
+    -fx-fill: #05060a;
+}
+
+.primary-button:pressed {
+    -fx-background-color: linear-gradient(to right, #5a52e6, #4dd0d6);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 6, 0, 0, 2);
+}
+
+.primary-button:pressed .text {
+    -fx-fill: #05060a;
+}
+
+.primary-button:disabled {
+    -fx-background-color: rgba(108, 99, 255, 0.3);
+    -fx-text-fill: rgba(5, 6, 10, 0.5);
+    -fx-opacity: 0.6;
+}
+
+/* Secondary Button - Glass effect with light text */
+.secondary-button {
+    -fx-background-color: rgba(255, 255, 255, 0.15);
+    -fx-border-color: rgba(255, 255, 255, 0.3);
+    -fx-border-width: 1.5px;
+    -fx-text-fill: #f4f6fb;
+    -fx-background-insets: 0, 0, 0, 0;
+}
+
+.secondary-button .text {
+    -fx-fill: #f4f6fb;
+    -fx-font-weight: 600;
+}
+
+.secondary-button:hover {
+    -fx-border-color: rgba(255, 255, 255, 0.5);
+    -fx-background-color: rgba(255, 255, 255, 0.22);
+    -fx-text-fill: #ffffff;
+    -fx-effect: dropshadow(gaussian, rgba(255, 255, 255, 0.2), 12, 0, 0, 4);
+}
+
+.secondary-button:hover .text {
+    -fx-fill: #ffffff;
+}
+
+.secondary-button:pressed {
+    -fx-background-color: rgba(255, 255, 255, 0.06);
+    -fx-border-color: rgba(255, 255, 255, 0.25);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 6, 0, 0, 2);
+}
+
+.secondary-button:pressed .text {
+    -fx-fill: #f4f6fb;
+}
+
+.secondary-button:disabled {
+    -fx-background-color: rgba(255, 255, 255, 0.04);
+    -fx-border-color: rgba(255, 255, 255, 0.08);
+    -fx-text-fill: rgba(244, 246, 251, 0.4);
+    -fx-opacity: 0.6;
+}
+
+.secondary-button:disabled .text {
+    -fx-fill: rgba(244, 246, 251, 0.4);
+}
+
+.ghost-button:disabled {
+    -fx-border-color: rgba(255, 255, 255, 0.1);
+    -fx-text-fill: rgba(244, 246, 251, 0.4);
+    -fx-opacity: 0.6;
+}
+
+.ghost-button {
+    -fx-background-color: transparent;
+    -fx-border-color: rgba(255, 255, 255, 0.2);
+    -fx-border-width: 1px;
+}
+
+.ghost-button:hover {
+    -fx-border-color: rgba(255, 255, 255, 0.4);
+    -fx-text-fill: #f4f6fb;
+}
+
+.hero-card .ghost-button {
+    -fx-background-radius: 24px;
+    -fx-font-size: 15px;
+    -fx-font-weight: 600;
+    -fx-letter-spacing: 0.5px;
+    -fx-min-width: 180px;
+    -fx-pref-width: 210px;
+    -fx-min-height: 52px;
+    -fx-pref-height: 52px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.25), 18, 0, 0, 6);
+    -fx-border-width: 1.5px;
+    -fx-border-color: rgba(255, 255, 255, 0.3);
+    -fx-background-color: rgba(255, 255, 255, 0.12);
+    -fx-text-fill: #f4f6fb;
+}
+
+.hero-card .ghost-button:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.2);
+    -fx-border-color: rgba(255, 255, 255, 0.5);
+    -fx-effect: dropshadow(gaussian, rgba(255, 255, 255, 0.2), 18, 0, 0, 5);
+}
+
+.hero-card .ghost-button:pressed {
+    -fx-background-color: rgba(255, 255, 255, 0.06);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 10, 0, 0, 3);
+}
+
+.hero-card .primary-button {
+    -fx-background-radius: 24px;
+    -fx-font-size: 15px;
+    -fx-font-weight: 600;
+    -fx-letter-spacing: 0.5px;
+    -fx-min-width: 180px;
+    -fx-pref-width: 210px;
+    -fx-min-height: 52px;
+    -fx-pref-height: 52px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.25), 18, 0, 0, 6);
+    -fx-padding: 14px 32px;
+}
+
+.hero-card .primary-button:hover {
+    -fx-effect: dropshadow(gaussian, rgba(108, 99, 255, 0.5), 20, 0, 0, 8);
+}
+
+.hero-card .primary-button:pressed {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 12, 0, 0, 4);
+}
+
+.results-table, .table-view {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-table-header-border-color: transparent;
+    -fx-table-cell-border-color: transparent;
+}
+
+/* Ensure table scrollbars are styled */
+.results-table .scroll-bar,
+.table-view .scroll-bar {
+    -fx-background-color: transparent;
+}
+
+.table-view .column-header-background, .table-view .filler {
+    -fx-background-color: transparent;
+}
+
+.table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-border-width: 0 0 1 0;
+    -fx-border-color: rgba(255, 255, 255, 0.08);
+    -fx-padding: 8px 12px;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: rgba(255, 255, 255, 0.55);
+    -fx-font-weight: 600;
+    -fx-font-size: 11px;
+    -fx-letter-spacing: 1px;
+    -fx-text-transform: uppercase;
+}
+
+.results-table .table-row-cell {
+    -fx-background-color: transparent;
+    -fx-border-width: 0;
+    -fx-padding: 4px 0;
+}
+
+.results-table .table-row-cell:odd {
+    -fx-background-color: rgba(255, 255, 255, 0.03);
+}
+
+/* Type column color coding in search results */
+.results-table .table-cell.type-folder {
+    -fx-text-fill: #4ec9b0;
+    -fx-font-weight: 600;
+}
+
+.results-table .table-cell.type-file {
+    -fx-text-fill: #d4d4d4;
+}
+
+.results-table .table-row-cell:selected {
+    -fx-background-color: rgba(108, 99, 255, 0.25);
+}
+
+.results-table .table-cell {
+    -fx-padding: 12px 16px;
+    -fx-text-fill: #f4f6fb;
+    -fx-border-width: 0;
+}
+
+.folder-tree {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.folder-tree .tree-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #f4f6fb;
+    -fx-padding: 6px 12px;
+}
+
+.folder-tree .tree-cell:selected {
+    -fx-background-color: rgba(108, 99, 255, 0.3);
+}
+
+.sidebar-card {
+    -fx-background-color: rgba(15, 20, 35, 0.9);
+    -fx-background-radius: 20px;
+    -fx-padding: 28px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.35), 30, 0.35, 0, 12);
+}
+
+.pill-list {
+    -fx-padding: 12px 0 0 0;
+}
+
+.pill-item {
+    -fx-text-fill: rgba(255, 255, 255, 0.65);
+}
+
+.input-label {
+    -fx-text-fill: rgba(255, 255, 255, 0.8);
+    -fx-font-weight: 600;
+}
+
+.report-scroll-pane {
+    -fx-background: transparent;
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+/* Wider scrollbar for report view - easier to grasp */
+.report-scroll-pane-wide .scroll-bar:vertical {
+    -fx-pref-width: 18px;
+    -fx-min-width: 18px;
+}
+
+.report-scroll-pane-wide .scroll-bar:vertical .thumb {
+    -fx-min-width: 12px;
+    -fx-background-insets: 3px;
+}
+
+.report-scroll-pane-wide .scroll-bar:vertical .track {
+    -fx-background-radius: 8px;
+}
+
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+/* Premium dark scrollbar styling - matches app theme */
+.scroll-bar:vertical,
+.scroll-bar:horizontal {
+    -fx-background-color: transparent;
+    -fx-pref-width: 12px;
+    -fx-pref-height: 12px;
+    -fx-background-insets: 0;
+}
+
+.scroll-bar .track {
+    -fx-background-color: rgba(255, 255, 255, 0.08);
+    -fx-background-radius: 6px;
+    -fx-border-color: transparent;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: rgba(255, 255, 255, 0.2);
+    -fx-background-radius: 6px;
+    -fx-background-insets: 2px;
+    -fx-min-width: 8px;
+    -fx-min-height: 8px;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.35);
+}
+
+.scroll-bar .thumb:pressed {
+    -fx-background-color: rgba(108, 99, 255, 0.6);
+}
+
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+    -fx-pref-width: 0;
+    -fx-pref-height: 0;
+    -fx-shape: "";
+}
+
+.scroll-bar .increment-arrow,
+.scroll-bar .decrement-arrow {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+    -fx-shape: "";
+}
+
+.scroll-bar:vertical .increment-button,
+.scroll-bar:vertical .decrement-button {
+    -fx-pref-height: 0;
+}
+
+.scroll-bar:horizontal .increment-button,
+.scroll-bar:horizontal .decrement-button {
+    -fx-pref-width: 0;
+}
+
+.report-container {
+    -fx-background-color: transparent;
+    -fx-padding: 24px;
+}
+
+/* Ensure report container matches data-card background */
+.data-card .report-container {
+    -fx-background-color: transparent;
+}
+
+/* Clickable report items (files/folders) */
+.clickable-report-item {
+    -fx-cursor: hand;
+}
+
+.clickable-report-item:hover {
+    -fx-opacity: 0.9;
+}
+
+.selected-report-item {
+    -fx-fill: #6c63ff !important;
+    -fx-font-weight: bold;
+}
+
+/* Report section cards - each analysis section gets its own card */
+.report-section-card {
+    -fx-background-color: rgba(20, 25, 40, 0.6);
+    -fx-background-radius: 16px;
+    -fx-padding: 20px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 20, 0.3, 0, 8);
+}
+
+.tooltip {
+    -fx-background-color: rgba(20, 25, 40, 0.98);
+    -fx-text-fill: #f4f6fb !important;
+    -fx-padding: 8px 12px;
+    -fx-background-radius: 10px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.6), 18, 0.35, 0, 6);
+    -fx-font-size: 12px;
+    -fx-font-weight: 500;
+    -fx-border-color: rgba(255, 255, 255, 0.2);
+    -fx-border-width: 1px;
+    -fx-border-radius: 10px;
+}
+
+/* Force white text in tooltips - override any inherited styles */
+.tooltip * {
+    -fx-text-fill: #f4f6fb !important;
+    -fx-fill: #f4f6fb !important;
+}
+
+.tooltip .text {
+    -fx-fill: #f4f6fb !important;
+}
+
+.tooltip .label {
+    -fx-text-fill: #f4f6fb !important;
+}
+
+.tooltip .label .text {
+    -fx-fill: #f4f6fb !important;
+}
+
+/* More specific overrides */
+.tooltip > .text {
+    -fx-fill: #f4f6fb !important;
+}
+
+.tooltip > * > .text {
+    -fx-fill: #f4f6fb !important;
+}
+
+/* Deep nested text nodes and labels */
+.tooltip Label {
+    -fx-text-fill: #f4f6fb !important;
+}
+
+.tooltip Label .text {
+    -fx-fill: #f4f6fb !important;
+}
+
+/* Explicit class for tooltips that need white text */
+.tooltip-white-text {
+    -fx-text-fill: #f4f6fb !important;
+}
+
+.tooltip-white-text * {
+    -fx-text-fill: #f4f6fb !important;
+    -fx-fill: #f4f6fb !important;
+}
+
+.tooltip-white-text .text {
+    -fx-fill: #f4f6fb !important;
+}
+
+.tooltip-white-text .label {
+    -fx-text-fill: #f4f6fb !important;
+}
+
+.tooltip-white-text .label .text {
+    -fx-fill: #f4f6fb !important;
+}
+
+.progress-indicator {
+    -fx-progress-color: #6c63ff;
+}
+
+/* Settings + legacy list styling refresh */
+.settings-content {
+    -fx-padding: 8px;
+}
+
+.paths-list {
+    -fx-background-color: rgba(255, 255, 255, 0.08);
+    -fx-border-color: rgba(255, 255, 255, 0.12);
+    -fx-border-radius: 16px;
+    -fx-background-radius: 16px;
+}
+
+.paths-list .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #f4f6fb;
+    -fx-padding: 12px 16px;
+}
+
+.paths-list .list-cell:selected {
+    -fx-background-color: rgba(108, 99, 255, 0.28);
+}
+
+.button-group {
+    -fx-padding: 16px 0 0 0;
+    -fx-alignment: center-left;
+}

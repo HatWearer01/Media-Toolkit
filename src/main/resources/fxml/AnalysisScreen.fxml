@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mediatoolkit.ui.controllers.AnalysisController" styleClass="screen-root">
+   <top>
+      <VBox spacing="8" styleClass="section-toolbar">
+         <Label text="Report" styleClass="section-title"/>
+         <HBox spacing="10" alignment="CENTER_LEFT">
+            <Label fx:id="statusLabel" text="Preparing..." styleClass="status-pill"/>
+            <ProgressIndicator fx:id="progressIndicator" visible="true" prefWidth="18" prefHeight="18"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <MenuButton fx:id="displayOptionsMenu" text="Display Options" styleClass="options-menu" mnemonicParsing="false">
+               <items>
+                  <CheckMenuItem fx:id="showSizeMenuItem" text="File size" mnemonicParsing="false"/>
+                  <CheckMenuItem fx:id="showCreatedMenuItem" text="Date created" mnemonicParsing="false"/>
+                  <CheckMenuItem fx:id="showModifiedMenuItem" text="Date modified" mnemonicParsing="false"/>
+               </items>
+            </MenuButton>
+         </HBox>
+      </VBox>
+   </top>
+   
+   <center>
+      <StackPane styleClass="data-card">
+         <ScrollPane fx:id="reportScrollPane" fitToWidth="true" styleClass="report-scroll-pane">
+            <VBox fx:id="reportContainer" styleClass="report-container"/>
+         </ScrollPane>
+      </StackPane>
+   </center>
+   
+   <bottom>
+      <HBox spacing="12" alignment="CENTER" styleClass="section-footer">
+         <Button fx:id="saveButton" text="Save" onAction="#handleSaveReport" disable="true" styleClass="secondary-button"/>
+         <Button fx:id="copyButton" text="Copy" onAction="#handleCopyReport" disable="true" styleClass="primary-button"/>
+         <Button fx:id="openButton" text="Open" onAction="#handleOpenLocation" disable="true" styleClass="secondary-button"/>
+         <Region HBox.hgrow="ALWAYS"/>
+         <Button fx:id="backButton" text="Back" onAction="#handleBack" styleClass="ghost-button"/>
+      </HBox>
+   </bottom>
+</BorderPane>
+

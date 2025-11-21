@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mediatoolkit.ui.controllers.SearchController" styleClass="screen-root">
+   <top>
+      <VBox spacing="12" styleClass="section-toolbar">
+         <Label text="File Intel" styleClass="section-eyebrow"/>
+         <HBox alignment="CENTER_LEFT" spacing="12">
+            <VBox spacing="4">
+               <Label text="Search. Triage. Act." styleClass="section-title"/>
+               <Label text="Query all roots at once. Open, copy, or analyze without leaving the keyboard." wrapText="true" styleClass="section-subtitle"/>
+            </VBox>
+         </HBox>
+         <HBox spacing="10" alignment="CENTER_LEFT">
+            <TextField fx:id="searchInput" promptText="Search files or folders..." onAction="#handleSearch" HBox.hgrow="ALWAYS" styleClass="search-input"/>
+            <Button fx:id="searchButtonControl" text="Search" onAction="#handleSearch" defaultButton="true" styleClass="primary-button"/>
+         </HBox>
+         <HBox spacing="10" alignment="CENTER_LEFT">
+            <Label fx:id="statusLabel" text="Ready" styleClass="status-pill"/>
+            <ProgressIndicator fx:id="progressIndicator" visible="false" prefWidth="18" prefHeight="18"/>
+         </HBox>
+      </VBox>
+   </top>
+   
+   <center>
+      <StackPane styleClass="data-card">
+         <TableView fx:id="resultsTable" styleClass="results-table">
+            <columns>
+               <TableColumn fx:id="sizeColumn" text="Size" prefWidth="100"/>
+               <TableColumn fx:id="typeColumn" text="Type" prefWidth="120"/>
+               <TableColumn fx:id="nameColumn" text="Name" prefWidth="320"/>
+               <TableColumn fx:id="locationColumn" text="Location" prefWidth="480"/>
+            </columns>
+         </TableView>
+      </StackPane>
+   </center>
+   
+   <bottom>
+      <VBox spacing="12" styleClass="section-footer">
+         <HBox spacing="10" alignment="CENTER">
+            <Label fx:id="pageInfoLabel" text="Page 1/1" styleClass="page-meta"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Button fx:id="prevPageButton" text="Previous" onAction="#handlePreviousPage" disable="true" styleClass="ghost-button"/>
+            <Label fx:id="pageNumberLabel" text="1" styleClass="page-number-pill"/>
+            <Button fx:id="nextPageButton" text="Next" onAction="#handleNextPage" disable="true" styleClass="ghost-button"/>
+            <Label text="Go to:" styleClass="page-meta"/>
+            <TextField fx:id="pageJumpField" promptText="Page" prefWidth="80" styleClass="depth-input"/>
+            <Button fx:id="pageJumpButton" text="Go" onAction="#handleJumpToPage" styleClass="secondary-button"/>
+         </HBox>
+         <HBox spacing="10" alignment="CENTER">
+            <Button fx:id="openButton" text="Open" onAction="#handleOpenLocation" disable="true" styleClass="secondary-button"/>
+            <Button fx:id="copyButton" text="Copy Path" onAction="#handleCopyPath" disable="true" styleClass="secondary-button"/>
+            <Button fx:id="analyzeButton" text="Analyze" onAction="#handleAnalyzeFolder" disable="true" styleClass="primary-button"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Button fx:id="backButton" text="Back" onAction="#handleBack" styleClass="ghost-button"/>
+         </HBox>
+      </VBox>
+   </bottom>
+</BorderPane>
+

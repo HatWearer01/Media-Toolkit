@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mediatoolkit.ui.controllers.FolderSelectionController" styleClass="screen-root">
+   <left>
+      <VBox spacing="16" styleClass="sidebar-card">
+         <Label text="Analyze Folders" styleClass="section-title"/>
+         <Label text="Use ▲▼ to navigate, [S] to select." wrapText="true" styleClass="section-subtitle"/>
+         <VBox spacing="8" styleClass="pill-list">
+            <Label text="Mirror-aware grouping" styleClass="pill-item"/>
+            <Label text="Depth-controlled traversal" styleClass="pill-item"/>
+            <Label text="Instant export-ready reports" styleClass="pill-item"/>
+         </VBox>
+      </VBox>
+   </left>
+   
+   <center>
+      <StackPane styleClass="data-card">
+         <TreeView fx:id="folderTree" styleClass="folder-tree"/>
+      </StackPane>
+   </center>
+   
+   <bottom>
+      <HBox spacing="12" alignment="CENTER" styleClass="section-footer">
+         <Label text="Depth" styleClass="input-label"/>
+         <TextField fx:id="depthInput" prefWidth="80" styleClass="depth-input"/>
+         <Button fx:id="analyzeButton" text="Analyze" onAction="#handleAnalyze" defaultButton="true" styleClass="primary-button"/>
+         <Region HBox.hgrow="ALWAYS"/>
+         <Button fx:id="backButton" text="Back" onAction="#handleBack" styleClass="ghost-button"/>
+      </HBox>
+   </bottom>
+</BorderPane>
+

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mediatoolkit.ui.controllers.SettingsController" styleClass="screen-root">
+   <top>
+      <VBox spacing="12" styleClass="section-toolbar">
+         <Label text="Settings" styleClass="section-title"/>
+         <Label text="Control which drives the toolkit watches." wrapText="true" styleClass="section-subtitle"/>
+      </VBox>
+   </top>
+   
+   <center>
+      <StackPane styleClass="data-card">
+         <VBox spacing="20" styleClass="settings-content">
+            <Label text="Search Roots" styleClass="section-title"/>
+            <Label text="Add or remove root folders. Invalid entries are highlighted." wrapText="true" styleClass="section-description"/>
+            
+            <ListView fx:id="pathsListView" styleClass="paths-list" prefHeight="320"/>
+            
+            <HBox spacing="12" styleClass="button-group">
+                    <Button fx:id="addButton" text="Add" onAction="#handleAddFolder" styleClass="primary-button"/>
+                    <Button fx:id="removeButton" text="Remove" onAction="#handleRemoveFolder" styleClass="secondary-button" disable="true"/>
+               <Region HBox.hgrow="ALWAYS"/>
+                    <Button fx:id="browseButton" text="Browse" onAction="#handleBrowseFolder" styleClass="ghost-button"/>
+            </HBox>
+         </VBox>
+      </StackPane>
+   </center>
+   
+   <bottom>
+      <HBox spacing="12" alignment="CENTER_RIGHT" styleClass="section-footer">
+         <Button fx:id="saveButton" text="Save" onAction="#handleSave" defaultButton="true" styleClass="primary-button"/>
+         <Button fx:id="cancelButton" text="Cancel" onAction="#handleCancel" styleClass="ghost-button"/>
+      </HBox>
+   </bottom>
+</BorderPane>
+
